@@ -1,0 +1,362 @@
+:root {
+  --azul-escuro: #1e3c72;
+  --azul: #2a5298;
+  --turquesa: #36b5c9;
+  --fundo: #f2f5fa;
+  --texto: #1f2937;
+  --texto-suave: #6b7280;
+  --borda: #dbe2ec;
+  --verde: #15803d;
+  --vermelho: #b91c1c;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* ---------------------------------------------------------------- cabeçalho */
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 28px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--azul-escuro), var(--azul) 60%, var(--turquesa));
+}
+
+.cabecalho-titulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.4rem;
+}
+
+.cabecalho-titulo h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.cabecalho-usuario {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cabecalho-usuario small {
+  opacity: 0.85;
+}
+
+.botao-sair {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  cursor: pointer;
+}
+
+.botao-sair:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* -------------------------------------------------------------------- painel */
+
+.painel {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.grade-formularios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.cartao {
+  padding: 20px 24px;
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(30, 60, 114, 0.06);
+}
+
+.cartao h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+  color: var(--azul-escuro);
+}
+
+/* -------------------------------------------------------------- formulários */
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formulario label,
+.formulario-atendimento label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+.linha-dupla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.linha-dupla > label {
+  min-width: 0;
+}
+
+.formulario input,
+.formulario select,
+.formulario-atendimento textarea {
+  width: 100%;
+}
+
+input,
+select,
+textarea {
+  padding: 9px 11px;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  color: var(--texto);
+  background: #fff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--turquesa);
+  outline-offset: 0;
+  border-color: transparent;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ------------------------------------------------------------------- botões */
+
+.botao-primario,
+.botao-secundario,
+.botao-perigo {
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.botao-primario {
+  border: none;
+  background: var(--azul);
+  color: #fff;
+}
+
+.botao-primario:hover {
+  background: var(--azul-escuro);
+}
+
+.botao-secundario {
+  border: 1px solid var(--azul);
+  background: #fff;
+  color: var(--azul);
+}
+
+.botao-perigo {
+  border: 1px solid var(--vermelho);
+  background: #fff;
+  color: var(--vermelho);
+}
+
+.botao-perigo:hover {
+  background: #fef2f2;
+}
+
+.botao-pequeno {
+  padding: 5px 10px;
+  font-size: 0.85rem;
+}
+
+/* ------------------------------------------------------------------- avisos */
+
+.aviso {
+  margin: 0;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.aviso-sucesso {
+  color: var(--verde);
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.aviso-erro {
+  color: var(--vermelho);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.cartao > .aviso {
+  margin-bottom: 14px;
+}
+
+/* ------------------------------------------------------------------- tabelas */
+
+.tabela-rolagem {
+  overflow-x: auto;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.tabela th,
+.tabela td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--borda);
+  vertical-align: middle;
+}
+
+.tabela th {
+  color: var(--texto-suave);
+  font-weight: 600;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.acoes input {
+  padding: 5px 8px;
+}
+
+.sem-acao,
+.especialidade {
+  color: var(--texto-suave);
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.etiqueta-agendada {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.etiqueta-realizada {
+  color: var(--verde);
+  background: #dcfce7;
+}
+
+.etiqueta-cancelada {
+  color: #6b7280;
+  background: #f3f4f6;
+}
+
+.vazio {
+  margin: 0;
+  color: var(--texto-suave);
+}
+
+/* ------------------------------------------------------ agenda do médico */
+
+.lista-consultas {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.item-consulta {
+  padding: 14px 16px;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+}
+
+.item-cabecalho {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.formulario-atendimento {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formulario-atendimento .botao-primario {
+  align-self: flex-start;
+}
+
+.observacoes {
+  margin: 10px 0 0;
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+@media (max-width: 560px) {
+  .linha-dupla {
+    grid-template-columns: 1fr;
+  }
+
+  .painel {
+    padding: 16px;
+  }
+}

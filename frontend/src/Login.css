@@ -1,0 +1,146 @@
+/* Fundo em degradê com cartão de vidro (glassmorphism) */
+.login-fundo {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 45%, #36b5c9 100%);
+}
+
+.login-cartao {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 16px 40px rgba(10, 25, 60, 0.35);
+}
+
+.login-avatar {
+  font-size: 84px;
+  opacity: 0.95;
+}
+
+.login-titulo {
+  margin: 0 0 8px;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.login-campo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.login-campo svg {
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+.login-campo input {
+  flex: 1;
+  padding: 12px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.login-campo input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.login-campo:focus-within {
+  border-bottom-color: #fff;
+  box-shadow: 0 2px 0 #fff;
+}
+
+.login-opcoes {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.88rem;
+}
+
+.login-lembrar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.login-lembrar input {
+  accent-color: #36b5c9;
+}
+
+.login-link {
+  padding: 0;
+  border: none;
+  background: none;
+  color: #fff;
+  font-size: 0.88rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login-botao {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: none;
+  border-radius: 24px;
+  background: #fff;
+  color: #1e3c72;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.15s ease;
+}
+
+.login-botao:hover:not(:disabled) {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.login-botao:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.login-botao:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.login-erro,
+.login-dica {
+  width: 100%;
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login-erro {
+  background: rgba(220, 38, 38, 0.85);
+}
+
+.login-dica {
+  background: rgba(255, 255, 255, 0.2);
+}
